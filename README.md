@@ -37,7 +37,7 @@ pipx install kaleido-launcher
 
 ```bash
 # Clone the repository
-git clone https://github.com/Tnoob-dev/KaleidoLauncher.git
+git clone https://github.com/Tnoob-dev/KaleidoLauncher.git kaleido/
 cd kaleido
 
 # Install in development mode
